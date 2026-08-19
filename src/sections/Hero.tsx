@@ -1,4 +1,4 @@
-import { ArrowRight, Sparkles, Compass, ShieldCheck, PlaneTakeoff, Star } from 'lucide-react';
+import { ArrowRight, Compass, ShieldCheck, PlaneTakeoff, Star } from 'lucide-react';
 
 export default function Hero() {
   return (

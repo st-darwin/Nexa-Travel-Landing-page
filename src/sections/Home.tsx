@@ -1,7 +1,7 @@
 
 import Navbar from '../components/Navbar'
-import Hero from '../components/Hero'
-import Badges from '../components/Badges'
+import Hero from './Hero'
+import Badges from './Badges'
 
 const Home = () => {
   return (
