@@ -14,4 +14,9 @@ export const navbarItems = [
     name: "Pricing",
     href: "#pricing",
   },
+  {
+    id : 3,
+    name : "Testimonials",
+    href : "#testimonials" 
+  }
 ];

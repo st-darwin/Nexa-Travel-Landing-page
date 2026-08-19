@@ -26,9 +26,11 @@ export default function Navbar() {
             <a
               key={item.id}
               href={item.href}
-              className="px-4 py-2 rounded-xl hover:bg-slate-100/80 hover:text-slate-950 transition-all duration-200"
+              className="relative px-4 py-2 text-slate-600 hover:text-slate-950 transition-colors duration-200 group"
             >
-              {item.name}
+              <span>{item.name}</span>
+              {/* Black Animated Underline */}
+              <span className="absolute bottom-1 left-4 right-4 h-0.5 bg-slate-900 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out origin-left" />
             </a>
           ))}
         </nav>
