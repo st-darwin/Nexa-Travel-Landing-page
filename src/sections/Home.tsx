@@ -2,6 +2,9 @@
 import Navbar from '../components/Navbar'
 import Hero from './Hero'
 import Badges from './Badges'
+import FeaturedDestinations from './FeaturedDestinations'
+import CoreFeatures from './CoreFeatures'
+import Testimonials from './Testimonials'
 
 const Home = () => {
   return (
@@ -9,6 +12,10 @@ const Home = () => {
         <Navbar/>
         <Hero/>
         <Badges/>
+        <FeaturedDestinations/>
+        <CoreFeatures/>
+        <Testimonials/>
+
        
     </div>
   )
