@@ -1,4 +1,5 @@
-import { Sparkles, ArrowRight, Plane, Heart } from 'lucide-react';
+import { Sparkles, ArrowRight , Heart } from 'lucide-react';
+import logo1 from '../assets/icons/logo1.svg';
 
 export default function Footer() {
   return (
@@ -50,8 +51,8 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-2.5">
-              <div className="w-10 h-10 rounded-xl bg-white text-slate-900 flex items-center justify-center font-black shadow-md">
-                <Plane className="w-5 h-5" />
+              <div className="w-10 h-10 rounded-xl  text-slate-900 flex items-center justify-center font-black shadow-md">
+             <img src={logo1} alt="logo" />
               </div>
               <span className="text-xl font-extrabold tracking-tight">Nexa Travel</span>
             </div>
@@ -124,16 +125,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Navigation Column 2: Resources */}
-          <div className="space-y-3">
-            <h4 className="text-xs font-bold tracking-wider uppercase text-slate-300">Resources</h4>
-            <ul className="space-y-2.5 text-sm text-slate-400">
-              <li><a href="#testimonials" className="hover:text-white transition-colors">Traveler Stories</a></li>
-              <li><a href="#routes" className="hover:text-white transition-colors">Route Optimizer</a></li>
-              <li><a href="#faq" className="hover:text-white transition-colors">Help Center</a></li>
-              <li><a href="#api" className="hover:text-white transition-colors">API Access</a></li>
-            </ul>
-          </div>
 
           {/* Navigation Column 3: Legal & Connect */}
           <div className="space-y-3">
