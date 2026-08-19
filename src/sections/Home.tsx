@@ -8,6 +8,7 @@ import Testimonials from './Testimonials'
 import Pricing from './Pricing'
 import InstantFlightBooking from './InstantFlightBooking'
 import SmartHotelBooking from './SmartHotelBooking'
+import ContactUs from './ContactUs'
 import Footer from './Fototer'
 
 const Home = () => {
@@ -22,6 +23,7 @@ const Home = () => {
         <SmartHotelBooking/>
         <Testimonials/>
         <Pricing/>
+        <ContactUs/>
         <Footer/>
 
        
