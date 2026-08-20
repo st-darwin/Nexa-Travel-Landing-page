@@ -143,8 +143,8 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>© 2026 Nexa Travel. All rights reserved.</p>
           <p className="flex items-center gap-1.5">
-            <span>Engineered with precision by Uzoma Solomon Tochukwu</span>
-            <Heart className="w-3.5 h-3.5 text-rose-500 fill-rose-500 inline" />
+            <span>Engineered with precision by Darwin</span>
+
           </p>
         </div>
 

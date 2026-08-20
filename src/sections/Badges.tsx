@@ -29,7 +29,7 @@ export default function Badges() {
   ];
 
   return (
-    <section className="py-20 bg-white border-y border-slate-200/60 font-sans">
+    <section id="experience" className="py-20 bg-white border-y border-slate-200/60 font-sans">
       <div className="max-w-7xl mx-auto px-6">
         
         {/* Section Header */}
