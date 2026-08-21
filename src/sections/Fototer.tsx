@@ -1,4 +1,4 @@
-import { Sparkles, ArrowRight , Heart } from 'lucide-react';
+import { Sparkles, ArrowRight  } from 'lucide-react';
 import logo1 from '../assets/icons/logo1.svg';
 
 export default function Footer() {
